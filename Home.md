@@ -1,4 +1,4 @@
-``Welcome to the MH wiki!
+# Welcome to the MH wiki!
 
 **Lab Tasks**
 
