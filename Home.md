@@ -11,3 +11,7 @@ Welcome to the MH wiki!
 [Task .4 (30-July-2017)](http://swift.sandbox.bluemix.net/#/repl/59a715a724a3015b837c84b6)
 
 [Task .5 (06-August-2017)](https://swift.sandbox.bluemix.net/#/repl/5986ed0fde7bd76e68675f14)
+
+[Task .6 (13-August-2017)](https://swift.sandbox.bluemix.net/#/repl/599028b608bc28326a66e3ae)
+
+[Task .7 (27-August-2017)](https://swift.sandbox.bluemix.net/#/repl/59a2920cc1dc27537074b73a)
