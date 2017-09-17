@@ -17,3 +17,5 @@ Welcome to the MH wiki!
 **No Task (20-August-2017) 1st Quiz Test**
 
 [Task .7 (27-August-2017)](https://swift.sandbox.bluemix.net/#/repl/59a2920cc1dc27537074b73a)
+
+**No Task (17-September-2017) 2nd Quiz Test**
