@@ -19,3 +19,5 @@ Welcome to the MH wiki!
 [Task .7 (27-August-2017)](https://swift.sandbox.bluemix.net/#/repl/59a2920cc1dc27537074b73a)
 
 **No Task (17-September-2017) 2nd Quiz Test**
+
+[Task .8 (24-September-2017)](https://swift.sandbox.bluemix.net/#/repl/59cb840ec7ede21ee8c1d1a7)
